@@ -6,70 +6,70 @@ exports[`SizedTreemap > renders the boustrophedon, horizontal-first layout witho
     style="width: 640px; height: 360px; position: absolute; overflow: hidden;"
   >
     <div
-      style="position: absolute; overflow: hidden; width: 233.9576873779297px; height: 145.70053100585938px; left: 0px; top: 0px;"
+      style="position: absolute; overflow: hidden; width: 233.958px; height: 145.701px; left: 0px; top: 0px;"
     >
       <div>
         Test10
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 212.68878173828125px; height: 145.70053100585938px; left: 233.9576873779297px; top: 0px;"
+      style="position: absolute; overflow: hidden; width: 212.689px; height: 145.701px; left: 233.958px; top: 0px;"
     >
       <div>
         Test9
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 193.353515625px; height: 145.70053100585938px; left: 446.646484375px; top: 0px;"
+      style="position: absolute; overflow: hidden; width: 193.354px; height: 145.701px; left: 446.646px; top: 0px;"
     >
       <div>
         Test8
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 183.546630859375px; height: 139.53204345703125px; left: 456.453369140625px; top: 145.70053100585938px;"
+      style="position: absolute; overflow: hidden; width: 183.547px; height: 139.532px; left: 456.453px; top: 145.701px;"
     >
       <div>
         Test7
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 166.860595703125px; height: 139.53204345703125px; left: 289.5927734375px; top: 145.70053100585938px;"
+      style="position: absolute; overflow: hidden; width: 166.861px; height: 139.532px; left: 289.593px; top: 145.701px;"
     >
       <div>
         Test6
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 151.6914520263672px; height: 139.53204345703125px; left: 137.9013214111328px; top: 145.70053100585938px;"
+      style="position: absolute; overflow: hidden; width: 151.691px; height: 139.532px; left: 137.901px; top: 145.701px;"
     >
       <div>
         Test5
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 137.9013214111328px; height: 139.53204345703125px; left: 0px; top: 145.70053100585938px;"
+      style="position: absolute; overflow: hidden; width: 137.901px; height: 139.532px; left: 0px; top: 145.701px;"
     >
       <div>
         Test4
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 233.9576873779297px; height: 74.76742553710938px; left: 0px; top: 285.2325744628906px;"
+      style="position: absolute; overflow: hidden; width: 233.958px; height: 74.7674px; left: 0px; top: 285.233px;"
     >
       <div>
         Test3
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 212.68882751464844px; height: 74.76742553710938px; left: 233.9576873779297px; top: 285.2325744628906px;"
+      style="position: absolute; overflow: hidden; width: 212.689px; height: 74.7674px; left: 233.958px; top: 285.233px;"
     >
       <div>
         Test2
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 193.3534698486328px; height: 74.76742553710938px; left: 446.6465148925781px; top: 285.2325744628906px;"
+      style="position: absolute; overflow: hidden; width: 193.353px; height: 74.7674px; left: 446.647px; top: 285.233px;"
     >
       <div>
         Test1
@@ -85,70 +85,70 @@ exports[`SizedTreemap > renders the boustrophedon, vertical-first layout without
     style="width: 360px; height: 640px; position: absolute; overflow: hidden;"
   >
     <div
-      style="position: absolute; overflow: hidden; width: 145.70053100585938px; height: 233.9576873779297px; left: 0px; top: 0px;"
+      style="position: absolute; overflow: hidden; width: 145.701px; height: 233.958px; left: 0px; top: 0px;"
     >
       <div>
         Test10
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 145.70053100585938px; height: 212.68878173828125px; left: 0px; top: 233.9576873779297px;"
+      style="position: absolute; overflow: hidden; width: 145.701px; height: 212.689px; left: 0px; top: 233.958px;"
     >
       <div>
         Test9
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 145.70053100585938px; height: 193.353515625px; left: 0px; top: 446.646484375px;"
+      style="position: absolute; overflow: hidden; width: 145.701px; height: 193.354px; left: 0px; top: 446.646px;"
     >
       <div>
         Test8
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 139.53204345703125px; height: 183.546630859375px; left: 145.70053100585938px; top: 456.453369140625px;"
+      style="position: absolute; overflow: hidden; width: 139.532px; height: 183.547px; left: 145.701px; top: 456.453px;"
     >
       <div>
         Test7
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 139.53204345703125px; height: 166.860595703125px; left: 145.70053100585938px; top: 289.5927734375px;"
+      style="position: absolute; overflow: hidden; width: 139.532px; height: 166.861px; left: 145.701px; top: 289.593px;"
     >
       <div>
         Test6
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 139.53204345703125px; height: 151.6914520263672px; left: 145.70053100585938px; top: 137.9013214111328px;"
+      style="position: absolute; overflow: hidden; width: 139.532px; height: 151.691px; left: 145.701px; top: 137.901px;"
     >
       <div>
         Test5
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 139.53204345703125px; height: 137.9013214111328px; left: 145.70053100585938px; top: 0px;"
+      style="position: absolute; overflow: hidden; width: 139.532px; height: 137.901px; left: 145.701px; top: 0px;"
     >
       <div>
         Test4
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 74.76742553710938px; height: 233.9576873779297px; left: 285.2325744628906px; top: 0px;"
+      style="position: absolute; overflow: hidden; width: 74.7674px; height: 233.958px; left: 285.233px; top: 0px;"
     >
       <div>
         Test3
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 74.76742553710938px; height: 212.68882751464844px; left: 285.2325744628906px; top: 233.9576873779297px;"
+      style="position: absolute; overflow: hidden; width: 74.7674px; height: 212.689px; left: 285.233px; top: 233.958px;"
     >
       <div>
         Test2
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 74.76742553710938px; height: 193.3534698486328px; left: 285.2325744628906px; top: 446.6465148925781px;"
+      style="position: absolute; overflow: hidden; width: 74.7674px; height: 193.353px; left: 285.233px; top: 446.647px;"
     >
       <div>
         Test1
@@ -164,28 +164,28 @@ exports[`SizedTreemap > renders without crashing 1`] = `
     style="width: 100px; height: 100px; position: absolute; overflow: hidden;"
   >
     <div
-      style="position: absolute; overflow: hidden; width: 70.00000762939453px; height: 57.142852783203125px; left: 0px; top: 0px;"
+      style="position: absolute; overflow: hidden; width: 70px; height: 57.1429px; left: 0px; top: 0px;"
     >
       <div>
         Test1
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 70.00000762939453px; height: 42.857147216796875px; left: 0px; top: 57.142852783203125px;"
+      style="position: absolute; overflow: hidden; width: 70px; height: 42.8571px; left: 0px; top: 57.1429px;"
     >
       <div>
         Test2
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 29.99999237060547px; height: 66.66666412353516px; left: 70.00000762939453px; top: 0px;"
+      style="position: absolute; overflow: hidden; width: 30px; height: 66.6667px; left: 70px; top: 0px;"
     >
       <div>
         Test3
       </div>
     </div>
     <div
-      style="position: absolute; overflow: hidden; width: 29.99999237060547px; height: 33.333335876464844px; left: 70.00000762939453px; top: 66.66666412353516px;"
+      style="position: absolute; overflow: hidden; width: 30px; height: 33.3333px; left: 70px; top: 66.6667px;"
     >
       <div>
         Test4
