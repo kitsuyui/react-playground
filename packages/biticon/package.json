@@ -1,7 +1,7 @@
 {
   "name": "@kitsuyui/react-biticon",
   "version": "0.0.0",
-  "description": "",
+  "description": "A React component that displays 128-bit data as an icon.",
   "repository": {
     "type": "git",
     "url": "https://github.com/kitsuyui/react-playground.git"
