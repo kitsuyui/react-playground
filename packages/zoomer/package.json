@@ -1,7 +1,7 @@
 {
   "name": "@kitsuyui/react-zoomer",
   "version": "0.0.0",
-  "description": "A component that displays text in the entire display area of the component.",
+  "description": "A React component that scales its content to the largest size that fits its parent element, found by binary search.",
   "repository": {
     "type": "git",
     "url": "https://github.com/kitsuyui/react-playground.git"
