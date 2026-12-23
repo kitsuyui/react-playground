@@ -6,7 +6,7 @@
   "private": true,
   "devDependencies": {
     "@storybook/addon-docs": "^10.6.5",
-    "@storybook/addon-links": "^10.6.5",
+    "@storybook/addon-links": "^11.0.7",
     "@storybook/builder-vite": "^11.0.2",
     "@storybook/react-vite": "^10.6.5",
     "@types/node": "^26.6.6",
