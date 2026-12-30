@@ -36,7 +36,7 @@ export default defineConfig({
       '**/*.stories.tsx',
     ],
     coverage: {
-      include: ['**/src'],
+      include: ['**/src/**/*.{ts,tsx}'],
       exclude: [
         '**/src/stories/**',
         '**/src/**/*.stories.tsx',
