@@ -1,6 +1,5 @@
 import type { StorybookConfig } from '@storybook/react-vite'
 import wasm from 'vite-plugin-wasm'
-import topLevelAwait from 'vite-plugin-top-level-await'
 import { cjsInterop } from 'vite-plugin-cjs-interop'
 
 const config: StorybookConfig = {
@@ -55,7 +54,6 @@ const withStorybookPlugins = (
   config.plugins = [
     ...(config.plugins || []),
     wasm(),
-    topLevelAwait(),
     cjsInterop({
       dependencies: [
         'react-use',
