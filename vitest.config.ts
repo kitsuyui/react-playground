@@ -7,6 +7,10 @@ export default defineConfig({
     wasm(),
     topLevelAwait(),
   ],
+  resolve: {
+    // jsdom runs in Node, where fetch cannot resolve Vite-generated root-relative WASM URLs.
+    alias: [{ find: /\.wasm\?url$/, replacement: '.wasm?url&inline' }],
+  },
   ssr: {
     noExternal: [
       // workaround for testing with wasm
@@ -32,7 +36,7 @@ export default defineConfig({
       '**/*.stories.tsx',
     ],
     coverage: {
-      include: ['**/src'],
+      include: ['**/src/**/*.{ts,tsx}'],
       exclude: [
         '**/src/stories/**',
         '**/src/**/*.stories.tsx',
