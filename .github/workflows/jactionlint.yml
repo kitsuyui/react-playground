@@ -23,6 +23,6 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: jdx/jactionlint@a65ab044e916760429068fe5794b8306abdfcbb9 # v2.3.0
+      - uses: jdx/jactionlint@5af0583c9b2d2fa84da88c0fa459e941abdee12b # v3.2.0
         with:
           profile: correctness
